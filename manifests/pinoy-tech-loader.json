@@ -5,8 +5,8 @@
   "version_code": 1,
   "mandatory": true,
   "is_mandatory": true,
-  "download_url": "https://github.com/lourencecabangal69-create/alph1tech-releases/releases/download/v4.6.1/PinoyTech.Loader.V4.6.1.exe",
+  "download_url": "https://github.com/lourencecabangal69-create/alph1tech-releases/releases/download/pinoy-tech-loader-release/PinoyTech.Loader.V4.6.1.exe",
   "sha256": "80ee6cecd2e8dbeea2015cf133f18e3633590806a87ca8f07b06db6c8c12e634",
-  "updated_at": "2026-12-05T14:37:07.8052138\u002B00:00",
+  "updated_at": "2026-12-05T14:38:20.9196620\u002B00:00",
   "min_version": "0.0.0"
 }
